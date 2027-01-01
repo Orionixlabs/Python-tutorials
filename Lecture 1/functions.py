@@ -9,7 +9,7 @@ def hello(to = "world"):  #This creates a function called hello.It also creates 
 
 def main():
     name = input("what's your name? ").strip().title()
-    user_name = name.split() [1]
+    user_name = name.split() [0]  #N/B the [0] always has to be o in this case to avoid crashes if one name is inputed.
     print(f"Hello Sir.{user_name}")
 
 main()
