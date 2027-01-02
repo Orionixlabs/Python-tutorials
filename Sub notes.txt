@@ -1,0 +1,3 @@
+Always try to ask if your code can be made more simple or more efficient. 
+Remember if you code works dont touch it unless needed.
+No developer has fully mastered coding so keep google,stack overflow and youtube as your best friends while coding.

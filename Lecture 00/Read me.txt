@@ -1,0 +1,1 @@
+This is CS50's first lecture, lecure 0 ,where he gets into the basics of python so pls go into the lecure since it's so helpful and will help you understund this repo.

@@ -1,0 +1,1 @@
+This is lecture 1 of CS50 where he goes deeper into python.
